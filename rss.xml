@@ -5,9 +5,27 @@
     <link>https://raw.githubusercontent.com/smichard/news-feed/main</link>
     <description>curated_collection</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 09:06:58 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 17:06:41 +0000</lastBuildDate>
     <generator>obsidian-rss-generator</generator>
     <atom:link href="https://raw.githubusercontent.com/smichard/news-feed/main/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>HSBC redirects all tech efforts to cybersecurity amid AI fears</title>
+      <link>https://www.finextra.com/newsarticle/48861/hsbc-redirects-all-tech-efforts-to-cybersecurity-amid-ai-fears---sky-news</link>
+      <description>HSBC has paused all non-mandatory technology work until the end of the year, ordering its entire tech workforce to focus on cyber-resilience amid growing concerns about the rise of AI-powered attacks and cryptographic weaknesses.</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.finextra.com/newsarticle/48861/hsbc-redirects-all-tech-efforts-to-cybersecurity-amid-ai-fears---sky-news</guid>
+      <enclosure url="https://www.finextra.com/finextra-images/top_pics/xl/5202.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://www.finextra.com/finextra-images/top_pics/xl/5202.jpg" medium="image" />
+    </item>
+    <item>
+      <title>How Alibaba served the same models on 82% fewer GPUs</title>
+      <link>https://www.bhupeshkumar.blog/blogs/alibaba-served-the-same-models-on-82-percent-fewer-gpus</link>
+      <description>Alibaba Cloud went from 1,192 GPUs to 213 for the same models and the same traffic. The only thing that changed was when the scheduler hands a GPU to the next model: at every token instead of every request.</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.bhupeshkumar.blog/blogs/alibaba-served-the-same-models-on-82-percent-fewer-gpus</guid>
+      <enclosure url="https://bhupeshkumar.blog/blogs/aegaeon-gpu-pooling-cover.svg" type="image/jpeg" length="0" />
+      <media:content url="https://bhupeshkumar.blog/blogs/aegaeon-gpu-pooling-cover.svg" medium="image" />
+    </item>
     <item>
       <title>Sandbox Your Agents - Jessica Forrester, Red Hat</title>
       <link>https://www.youtube.com/watch?v=ARFC0ono7qk&amp;t=4s</link>
