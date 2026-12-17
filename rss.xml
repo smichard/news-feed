@@ -5,9 +5,54 @@
     <link>https://raw.githubusercontent.com/smichard/news-feed/main</link>
     <description>curated_collection</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 09:08:30 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 17:09:41 +0000</lastBuildDate>
     <generator>obsidian-rss-generator</generator>
     <atom:link href="https://raw.githubusercontent.com/smichard/news-feed/main/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>EnMaaS: Red Hat's pilot for open source inference reduces token costs by 40</title>
+      <link>https://www.redhat.com/en/blog/EnMaaS-Red-Hat-pilot-for-open-source-inference</link>
+      <description>Discover how Red Hat’s EnMaaS combines Praxis and llm-d to power enterprise-scale open source inference, slash commercial API spend, and boost developer velocity.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.redhat.com/en/blog/EnMaaS-Red-Hat-pilot-for-open-source-inference</guid>
+      <enclosure url="https://www.redhat.com/themes/custom/rhdc/img/red-hat-social-share.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://www.redhat.com/themes/custom/rhdc/img/red-hat-social-share.jpg" medium="image" />
+    </item>
+    <item>
+      <title>How we trained the fastest DSpark for Kimi-K3 using GB300 NVL72</title>
+      <link>https://vllm.ai/blog/2026-09-15-kimi-k3-dspark</link>
+      <description>How Speculators and Mooncake enabled multi-node DSpark training for Kimi K3.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://vllm.ai/blog/2026-09-15-kimi-k3-dspark</guid>
+      <enclosure url="https://vllm.ai/blog-assets/figures/2026-09-15-kimi-k3-dspark/throughput-vs-interactivity.png" type="image/jpeg" length="0" />
+      <media:content url="https://vllm.ai/blog-assets/figures/2026-09-15-kimi-k3-dspark/throughput-vs-interactivity.png" medium="image" />
+    </item>
+    <item>
+      <title>Lerne Skydive kennen</title>
+      <link>https://openai.com/de-DE/index/meet-skydive/?utm_source=www.humanintheloop.online&amp;utm_medium=newsletter&amp;utm_campaign=how-you-should-think-about-ai-adoption-in-2027&amp;_bhlid=4f62ec82073467e9e354eb04bc17ce0053e86548</link>
+      <description>Mit Skydive kann ChatGPT deinen Mac in Echtzeit sehen und bedienen. Gib Anweisungen per Text oder Sprache und steuere die Arbeit mit.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://openai.com/de-DE/index/meet-skydive/?utm_source=www.humanintheloop.online&amp;utm_medium=newsletter&amp;utm_campaign=how-you-should-think-about-ai-adoption-in-2027&amp;_bhlid=4f62ec82073467e9e354eb04bc17ce0053e86548</guid>
+      <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&amp;h=900&amp;fit=fill" type="image/jpeg" length="0" />
+      <media:content url="https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&amp;h=900&amp;fit=fill" medium="image" />
+    </item>
+    <item>
+      <title>Prelude 9B: the first open model from OpenEuroLLM 🎶</title>
+      <link>https://openeurollm.eu/blog/prelude-announcement</link>
+      <description>We're proud to announce Prelude 9B, the first official model from the OpenEuroLLM consortium.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://openeurollm.eu/blog/prelude-announcement</guid>
+      <enclosure url="https://openeurollm.eu/opengraph-image.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://openeurollm.eu/opengraph-image.jpg" medium="image" />
+    </item>
+    <item>
+      <title>Wir stellen GPT‑6.3 Astra vor</title>
+      <link>https://openai.com/de-DE/index/introducing-gpt-6-3-astra/?utm_source=www.humanintheloop.online&amp;utm_medium=newsletter&amp;utm_campaign=how-you-should-think-about-ai-adoption-in-2027&amp;_bhlid=bc3f11bd6e736f24eb453d4fa24a457eea1b02c9</link>
+      <description>Wir stellen GPT‑6.3 Astra vor, unser neues Flagship-Modell für deine anspruchsvollsten Aufgaben.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://openai.com/de-DE/index/introducing-gpt-6-3-astra/?utm_source=www.humanintheloop.online&amp;utm_medium=newsletter&amp;utm_campaign=how-you-should-think-about-ai-adoption-in-2027&amp;_bhlid=bc3f11bd6e736f24eb453d4fa24a457eea1b02c9</guid>
+      <enclosure url="https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg" medium="image" />
+    </item>
     <item>
       <title>2027 Tech Predictions: Welcome To The Age Of Agentic Governance</title>
       <link>https://www.forbes.com/sites/delltechnologies/2026/12/08/2027-tech-predictions-welcome-to-the-age-of-agentic-governance/</link>
