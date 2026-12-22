@@ -5,9 +5,27 @@
     <link>https://raw.githubusercontent.com/smichard/news-feed/main</link>
     <description>curated_collection</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 09:07:05 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 17:06:44 +0000</lastBuildDate>
     <generator>obsidian-rss-generator</generator>
     <atom:link href="https://raw.githubusercontent.com/smichard/news-feed/main/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Introducing Claude Opus 5.6 and Claude Sonnet 5.6</title>
+      <link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
+      <description>More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</guid>
+      <enclosure url="https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg" medium="image" />
+    </item>
+    <item>
+      <title>Mistral 5. Nano and Flash</title>
+      <link>https://mistral.ai/news/mistral-5/</link>
+      <description>The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://mistral.ai/news/mistral-5/</guid>
+      <enclosure url="https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg" medium="image" />
+    </item>
     <item>
       <title>EnMaaS: Red Hat's pilot for open source inference reduces token costs by 40</title>
       <link>https://www.redhat.com/en/blog/EnMaaS-Red-Hat-pilot-for-open-source-inference</link>
