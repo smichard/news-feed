@@ -5,9 +5,16 @@
     <link>https://raw.githubusercontent.com/smichard/news-feed/main</link>
     <description>curated_collection</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 17:06:47 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:06:33 +0000</lastBuildDate>
     <generator>obsidian-rss-generator</generator>
     <atom:link href="https://raw.githubusercontent.com/smichard/news-feed/main/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Resource Efficiency</title>
+      <link>https://sablierapp.dev/concepts/resource-efficiency/</link>
+      <description>Sablier saves resources by stopping containers when nobody is using them and starting them back on demand. This page explains how to measure those savings.How Sablier saves resources Without Sablier, every container runs 24 hours a day whether it is being used or not. With Sablier, a container runs only when a request triggers it, then stops automatically after a configurable idle timeout.The saving is in the idle dimension: the hours per day a container is not being used. A typical homelab service might be accessed for 1-3 hours a day, meaning it is idle 88-96 % of the time. Stopping it during those idle hours reclaims CPU, RAM, and the power that drives both.</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sablierapp.dev/concepts/resource-efficiency/</guid>
+    </item>
     <item>
       <title>Introducing Claude Opus 5.6 and Claude Sonnet 5.6</title>
       <link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
